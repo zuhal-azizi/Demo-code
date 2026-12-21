@@ -1,0 +1,32 @@
+/* Shared styling for the Student Academic Portal demonstration */
+:root{--red:#df241b;--green:#2f7d32;--pale:#ccebd8;--line:#d4d4d4;--ink:#171717}
+*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:#fff}
+.demo-strip{height:25px;background:#f2f2f2;border-bottom:1px solid #ccc;display:flex;align-items:center;justify-content:flex-end;padding:0 18px;font-size:11px;color:#555;letter-spacing:.5px}
+.topbar{height:48px;background:var(--red);color:#fff;display:flex;align-items:center;padding:0 10px;gap:2px;box-shadow:0 1px 3px #999}
+.top-icon{height:38px;min-width:42px;display:grid;place-items:center;font-size:25px;color:white;border:0;background:transparent;cursor:pointer;text-decoration:none}
+.top-icon:hover{background:#bd1c15}.brand{font-weight:bold;font-size:16px;white-space:nowrap}
+.search{margin:auto;width:min(330px,40vw);height:36px;background:#17232d;border:1px solid #9da4aa;border-radius:4px;color:white;padding:8px 12px;font-size:14px}
+.shell{display:flex;min-height:calc(100vh - 73px)}.sidebar{width:320px;flex:0 0 320px;border-right:1px solid #aaa;background:#fafafa}
+.nav-item{min-height:58px;display:flex;align-items:center;gap:12px;padding:12px 10px;border-bottom:1px solid #ccc;color:#111;text-decoration:none;font-size:16px;cursor:pointer}
+.nav-item:hover{background:#e8f4ec}.nav-item.active{background:var(--pale);font-weight:bold}.nav-emoji{font-size:22px;width:28px;text-align:center}
+main{padding:16px;flex:1;min-width:0}.page-title{font-size:22px;font-weight:bold;margin:0 0 16px}.section-title{font-size:21px;margin:0 0 16px}
+.status{display:flex;align-items:center;gap:8px;margin:8px 0 18px;font-size:16px}.check{display:inline-grid;place-items:center;width:19px;height:19px;border-radius:50%;background:var(--green);color:#fff;font-size:13px;font-weight:bold;flex:0 0 19px}
+.notice{border:1px solid #ddd;border-radius:17px;padding:17px;margin:16px 0 14px;font-size:16px}
+.summary{text-align:center;margin:16px 0 24px}.summary strong{color:#555;margin-right:12px}
+.subhead{font-size:18px;color:#96591d;font-weight:bold;border-bottom:1px solid #ccc;padding-bottom:4px;margin:0 0 12px}
+.table-wrap{overflow-x:auto}table{width:100%;border-collapse:collapse;min-width:760px;font-size:16px}
+th{background:#f7f7f7;text-align:left;font-weight:bold;border:1px solid #d3d3d3;padding:12px 8px}
+td{border:1px solid #d3d3d3;padding:15px 8px}tbody tr.course-row{cursor:pointer}tbody tr.course-row:hover{background:#f0f7f2}
+.course-code{font-weight:bold}.grade{color:#666;text-align:center}.status-cell{white-space:nowrap}.chevron{font-size:23px;color:#666;text-align:right;width:28px}
+.detail-top{display:flex;gap:18px;align-items:flex-start;flex-wrap:wrap;margin:12px 0 28px}.detail-top h2{margin:0 0 5px;font-size:22px}.detail-top p{margin:0 0 12px;color:#555}
+.action{border:1px solid #bbb;background:#f8f8f8;padding:9px 14px;border-radius:4px;margin-right:8px;cursor:pointer;font-size:14px}.action:hover{background:#eee}
+h2.block-title{font-size:21px;margin:24px 0 12px}.info-grid{display:grid;grid-template-columns:minmax(180px,260px) 1fr;max-width:900px;border-top:1px solid #ddd}
+.info-grid div{padding:12px 10px;border-bottom:1px solid #ddd}.info-grid .key{font-weight:bold;background:#fafafa}
+.component-list{max-width:900px;border-collapse:collapse;width:100%;min-width:0}.component-list td{padding:10px}.component-list td:last-child{color:#555}
+.advisor-card,.home-card{max-width:900px;border:1px solid #ddd;border-radius:12px;padding:22px;background:#fff;line-height:1.65}
+.advisor-card h2{margin-top:0}.home-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px;margin-top:22px}
+.home-tile{border:1px solid #ddd;border-radius:9px;padding:18px;cursor:pointer;background:#fafafa;color:inherit;text-decoration:none;display:block}
+.home-tile:hover{background:#eef7f0}.home-tile strong{display:block;margin-bottom:7px}
+.graduation-date{font-size:28px;font-weight:bold;color:#276d32;margin:12px 0}.small-note{font-size:12px;color:#666;margin-top:22px}
+@media(max-width:760px){.sidebar{width:240px;flex-basis:240px}.nav-item{font-size:14px;padding:10px 7px}main{padding:12px}.search{width:38vw}}
+@media(max-width:560px){.shell{display:block}.sidebar{width:100%;border-right:0;display:flex;overflow-x:auto}.nav-item{min-width:170px;border-right:1px solid #ccc}.brand{display:none}.search{width:48vw}}

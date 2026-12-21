@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Academic Progress — Student Academic Portal </title><link rel="stylesheet" href="style.css"> <link rel="icon" type="image/png" href="icon-16x16.png"></head>
+<body><div id="header"></div><div class="shell"><aside class="sidebar" id="sidebar"></aside><main><h1 class="page-title">Requirement Details</h1><h2 class="section-title">Required First Semester Courses</h2>
+<div class="status"><span class="check">✓</span> Satisfied</div>
+<div class="notice">You have successfully completed all required courses.</div>
+<div class="summary"><strong>Courses</strong> 5 required, 5 taken, 0 needed</div>
+<div class="subhead">Courses</div><p>The following courses have been used to satisfy this requirement:</p>
+<div class="table-wrap"><table><thead><tr><th>Course ↕</th><th>Description ↕</th><th>Units ↕</th><th>When/Typically Offered ↕</th><th>Grade</th><th>Status</th><th></th></tr></thead><tbody id="course-rows"></tbody></table></div>
+<p class="small-note">official academic student record.</p></main></div>
+<script src="script.js"></script><script>document.getElementById("header").innerHTML=renderHeader();renderSidebar("progress");document.getElementById("course-rows").innerHTML=courses.map((c,i)=>`<tr class="course-row" onclick="location.href=courseUrl(${i})"><td class="course-code">${c.code}</td><td>${c.name}</td><td>${c.units}</td><td>${c.term}</td><td class="grade">${c.grade}</td><td class="status-cell"><span class="check">✓</span> &nbsp;Taken</td><td class="chevron">›</td></tr>`).join("");</script></body></html>

@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Course Detail — Student Academic Portal </title><link rel="stylesheet" href="style.css">  <link rel="icon" type="image/png" href="icon-16x16.png"> </head>
+<body><div id="header"></div><div class="shell"><aside class="sidebar" id="sidebar"></aside><main><h1 class="page-title">Course Information</h1><div id="course-detail"></div>
+<p class="small-note">Course information shown here is the official course grade record for each semester.</p></main></div>
+<script src="script.js"></script><script>document.getElementById("header").innerHTML=renderHeader();renderSidebar("progress");const params=new URLSearchParams(location.search);const index=Number(params.get("id"));const c=courses[index];const target=document.getElementById("course-detail");
+if(!c||!Number.isInteger(index)){target.innerHTML="<p>Course not found. <a href='progress.html'>Return to Academic Progress</a>.</p>";}
+else{target.innerHTML=`
+<div class="detail-top"><div><h2>${c.code}</h2><p>${c.name}</p><button class="action" onclick="alert('Class schedule')">View Classes</button><button class="action" onclick="alert('Added to planner ()')">Add to Planner</button></div></div>
+<h2 class="block-title">Course Detail</h2> <div class="info-grid">
+<div class="key">Course Career</div><div>Postsecondary Education</div><div class="key">Units</div><div>${c.units}</div>
+<div class="key">Grading</div><div>Graded</div><div class="key">Academic Group</div><div>Seneca College</div>
+<div class="key">Academic Organization</div><div>Seneca College</div></div>
+<h2 class="block-title">Course Components</h2><table class="component-list"><tbody>
+<tr><td>Lecture</td><td>Required</td></tr><tr><td>Lab</td><td>Required</td></tr><tr><td>Supported Learning Group</td><td>Required</td></tr></tbody></table>
+<h2 class="block-title">Enrollment Information</h2><div class="info-grid">
+<div class="key">Course Attribute</div><div>• Mandatory postsecondary<br>• Lab Course/Field Work<br>• English Instruction<br>• Eligible for challenge exam<br>• Eligible for portfolio assessment</div></div>`;}</script></body></html>
